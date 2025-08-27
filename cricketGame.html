@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cricket Game</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<h1>Bat Ball Stump Game</h1>
+<button onclick=" 
+let randomNumber=Math.floor(Math.random()*3+1);
+let computerChoice;
+if(randomNumber>=1 &&randomNumber<2)
+{                                   
+  computerChoice='Bat';
+  /* console.log('computer choice is Ball'); */
+}
+else if(randomNumber>=2 && randomNumber<3)
+{
+  computerChoice='Ball';
+  /* console.log('computer choise is Ball'); */
+}
+else{
+  computerChoice='Stump';
+  /* console.log('computer choise is Stump'); */
+}
+/* const computerChoiceMsg=`computer choice is ${computerChoice}`; */
+let resultMsg;
+if(computerChoice==='Ball'){
+  resultMsg='User Won';
+}
+else if(computerChoice==='Bat'){
+  resultMsg=`It's a tie`;
+
+}
+else if(computerChoice==='Stump')
+{
+ resultMsg= 'Computer has Won ';
+}
+alert(`You have choice Bat . computer choice is ${computerChoice} And ${resultMsg}`);
+">Bat
+</button>
+<button onclick="
+let randomNumber2=Math.floor(Math.random()*3+1);
+let computerChoice2;
+if(randomNumber2>=1 && randomNumber2<2)
+{
+computerChoice2='Ball';
+}
+else if(randomNumber2>=2 && randomNumber2<3)
+{
+  computerChoice2='Bat';
+}
+else{
+  computerChoice2='Stump';
+}
+let resultMsg2; 
+if(computerChoice2==='Ball')
+{
+  resultMsg2=`It's a tie`;
+}
+else if(computerChoice2==='Bat')
+{
+  resultMsg2='Computer has Won';
+}
+else if(computerChoice2==='Stump')
+{
+resultMsg2='User Win'
+}
+alert(`You have choice Ball. computer choice is ${computerChoice2} and ${resultMsg2}`);
+">Ball</button>
+<button onclick="
+let randomNumber3=Math.floor(Math.random()*3+1);
+let computerChoice3;
+if(randomNumber3>=1 && randomNumber3<2)
+{
+  computerChoice3='Bat';
+}
+else if(randomNumber3>=2 && randomNumber3<3)
+{
+  computerChoice3='Boll';
+}
+else{
+  computerChoice3='Stump';
+}
+let resultMsg3;
+if(computerChoice3==='Stump')
+{
+  resultMsg3=`It's a tie`;
+}
+else if(computerChoice3==='Boll')
+{
+  resultMsg3='Computer has Won';
+}
+else if(computerChoice3==='Bat')
+{
+  resultMsg3='User Win';
+}
+alert(`You have choice Stump .computer choice is ${computerChoice3} and ${resultMsg3}`);
+
+">Stump</button>
+</body>
+</html>

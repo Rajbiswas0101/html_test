@@ -1,0 +1,12 @@
+body{
+  text-align: center;
+}
+button{
+  background-color: palevioletred;
+  border-radius: 5px;
+  box-shadow:0px 0px 5px 5px black;
+}
+button:hover{
+  color: white;
+  background-color: blueviolet;
+}
